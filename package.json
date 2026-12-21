@@ -1,0 +1,22 @@
+{
+  "name": "dts-svelte-4",
+  "description": "Test repo for `esm-d-ts` & plugin to generate declarations for Svelte 4 components - comparison for dts-svelte-5",
+  "version": "0.0,0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@typhonjs-build-test/esm-d-ts" : "^0.4.1",
+    "@typhonjs-build-test/esm-d-ts-plugin-svelte": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": "github:typhonjs-svelte-scratch/dts-svelte-4",
+  "bugs": "https://github.com/typhonjs-svelte-scratch/dts-svelte-4/issues",
+  "scripts": {
+    "svelte-4-js-import-types": "esm-d-ts gen test/fixture/src/svelte-4/javascript/import-types/index.js --output test/fixture/output/svelte-4/javascript/import-types/index.d.ts --loglevel debug",
+    "svelte-4-js-@import": "esm-d-ts gen test/fixture/src/svelte-4/javascript/@import/index.js --output test/fixture/output/svelte-4/javascript/@import/index.d.ts --loglevel debug",
+    "svelte-4-ts": "esm-d-ts gen test/fixture/src/svelte-4/typescript/index.ts --output test/fixture/output/svelte-4/typescript/index.d.ts --loglevel debug"
+  }
+}
